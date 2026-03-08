@@ -61,6 +61,7 @@ export default function TvScreen(props)
     </mesh>
     
     <group ref={logosRef}>
+      {/* Row 1: GitHub, X/Twitter, LinkedIn */}
       <mesh 
         position={[0.4, 2.45, -3.48]} 
         scale={[0.09, 0.1, 0.1]} 
@@ -88,10 +89,11 @@ export default function TvScreen(props)
         <meshBasicMaterial  map={linledinTexture} transparent />
       </mesh>
 
+      {/* Row 2: CV Download, YouTube, Instagram */}
       <mesh 
         position={[0.4, 2.25, -3.48]} 
         scale={[0.07, 0.1, 0.1]}
-        onClick={() => handleClick("https://www.instagram.com/djdish23/")}
+        onClick={() => handleClick("/CV/DishaJainCV.pdf")}
       >
         <planeGeometry/>
         <meshBasicMaterial  map={cvTexture} transparent />
@@ -109,7 +111,7 @@ export default function TvScreen(props)
       <mesh 
         position={[0.8, 2.25, -3.48]} 
         scale={[0.09, 0.12, 0.12]}
-        onClick={() => handleClick("mailto:dishajain2358@gmail.com")}
+        onClick={() => handleClick("https://www.instagram.com/djdish23/")}
       >
         <planeGeometry/>
         <meshBasicMaterial  map={workTexture} transparent />
